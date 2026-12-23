@@ -5,11 +5,19 @@
     <classes>
       <class name="Test.productsearchtest">
         <methods>
+          <include name="verifytitle"/>
           <include name="teardown"/>
           <include name="verifyproductsearch"/>
           <include name="setup"/>
         </methods>
       </class> <!-- Test.productsearchtest -->
+      <class name="Test.Logintest">
+        <methods>
+          <include name="verifyloginpage"/>
+          <include name="teardown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- Test.Logintest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
